@@ -1,0 +1,11 @@
+exploit.py
+SOLUTION.md
+README.md
+.git
+.gitignore
+__pycache__
+*.pyc
+*.pyo
+*.log
+test_*.py
+
